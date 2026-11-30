@@ -1,7 +1,7 @@
 import math
 import random
 import pygame
-import time
+
 
 
 SCREEN_WIDTH = 800
